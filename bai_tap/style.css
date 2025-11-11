@@ -1,0 +1,216 @@
+/* style.css - giao diện giống ảnh đính kèm */
+:root {
+  --green-1: #b9e986;
+  --green-2: #8fd14a;
+  --green-3: #6fbf36;
+  --accent: #f6b84d;
+  --border: #2f8a1e;
+  --content-bg: #ffffff;
+}
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background: linear-gradient(#bfeaa6, #98df62);
+  margin: 0;
+  padding: 20px;
+}
+.site-wrap {
+  max-width: 1000px;
+  margin: 0 auto;
+  border: 4px solid var(--border);
+  background: #e6f9d6;
+}
+.site-header {
+  background: linear-gradient(90deg, var(--green-2), var(--green-3));
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  border-bottom: 4px solid var(--border);
+}
+.logo {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  color: #fff;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.2);
+}
+.slogan {
+  color: #fff;
+  font-weight: bold;
+}
+.site-main {
+  display: grid;
+  grid-template-columns: 200px 1fr 220px;
+  gap: 10px;
+  padding: 12px;
+}
+
+.left-nav {
+  background: var(--green-1);
+  padding: 10px;
+  border: 2px solid var(--border);
+}
+.left-nav h3 {
+  margin: 0 0 8px 0;
+  color: var(--border);
+}
+.section-title {
+  font-weight: bold;
+  background: var(--green-2);
+  padding: 6px;
+  margin-bottom: 6px;
+  border: 1px solid var(--border);
+  color: #fff;
+}
+.left-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.left-nav li {
+  margin: 4px 0;
+}
+.left-nav a {
+  display: block;
+  padding: 6px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #003300;
+  text-decoration: none;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+.left-nav a:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.content {
+  background: var(--content-bg);
+  padding: 12px;
+  border: 2px solid var(--border);
+  min-height: 360px;
+}
+.content h2 {
+  margin-top: 0;
+}
+.content-box {
+  min-height: 240px;
+  border: 1px solid #e0e0e0;
+  padding: 12px;
+}
+
+.right-panel {
+  background: var(--green-1);
+  padding: 12px;
+  border: 2px solid var(--border);
+}
+.login-form label {
+  display: block;
+  margin: 8px 0 4px;
+}
+.login-form input {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+}
+.login-form .actions {
+  display: flex;
+  gap: 8px;
+}
+.login-form button {
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  background: var(--accent);
+  cursor: pointer;
+}
+.btn-cancel {
+  background: #ddd;
+}
+
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 18px;
+  background: var(--green-2);
+  border-top: 4px solid var(--border);
+  color: #002200;
+}
+
+/* Responsive */
+@media (max-width: 860px) {
+  .site-main {
+    grid-template-columns: 1fr;
+  }
+  .right-panel {
+    order: 3;
+  }
+  .left-nav {
+    order: 1;
+  }
+  .content {
+    order: 2;
+  }
+}
+
+/* BT1/BT2 form specific styling to match sample */
+.calc-box {
+  border: 2px solid #4863c7;
+  background: #e9e9ee;
+  padding: 8px;
+}
+.calc-row {
+  display: flex;
+  align-items: center;
+  padding: 6px 8px;
+  border-bottom: 2px solid #4863c7;
+}
+.calc-row label {
+  width: 110px;
+  flex: 0 0 110px;
+  color: #333;
+}
+.calc-row input[type="text"] {
+  flex: 1;
+  padding: 6px;
+  border: 1px solid #9aa6c9;
+  background: #fff;
+  height: 22px;
+}
+.ops {
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+  background: #dcdfe8;
+  border: 2px solid #bfc9e6;
+  margin: 6px 0;
+}
+.op-btn {
+  width: 36px;
+  height: 28px;
+  border: 1px solid #7a89c6;
+  background: #f2f4fb;
+  cursor: pointer;
+  margin: 0 6px;
+  border-radius: 4px;
+}
+.op-btn.active {
+  background: #6a79d6;
+  color: #fff;
+  border-color: #4863c7;
+}
+.result {
+  padding: 8px;
+  border-top: 2px solid #4863c7;
+  background: #fff;
+  margin-top: 6px;
+}
+.errors {
+  color: #b00;
+  margin-top: 6px;
+}
+
+.calc-row:last-child {
+  border-bottom: none;
+}
